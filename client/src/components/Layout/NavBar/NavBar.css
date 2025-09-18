@@ -1,0 +1,76 @@
+.navbar-container{
+    overflow: hidden;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.17);
+}
+
+/* Increase overall navbar height */
+.navbar {
+  padding-top: 10px;   /* adjust values as needed */
+  padding-bottom: 10px;
+  background-color: rgba(246, 47, 47, 0.888);
+}
+
+/* Increase clickable area of links */
+.navbar-nav .nav-link {
+  padding: 15px 15px;  /* vertical | horizontal */
+  font-size: 18px;
+}
+
+
+.navbar-nav {
+    display: flex;
+    justify-content: space-evenly;
+    flex:1;
+    
+}
+
+.nav-link {
+    font-weight: bolder;
+}
+
+
+.navbar-nav .nav-link:hover {
+   
+  color: rgb(255, 255, 255) !important;    
+  transition: all 0.3s ease;
+  text-decoration: underline;
+}
+
+
+
+.topbar-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgb(9, 174, 108);
+    color: rgb(228, 221, 221);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-top: 13px;
+    padding-bottom: 7px;
+    font-size: 15px;
+}
+
+.navbar .btn {
+  background-color: white;   
+  color: rgb(9, 174, 108);              
+  border: 3px solid rgb(9, 174, 108);   
+  border-radius: 7px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.navbar .btn:hover {
+  background-color: rgb(9, 174, 108);
+  color: white;
+}
+
+.brandlogo{
+    width: 250px;
+    height: 100px;
+    
+}
+
+.brandlogo:hover{
+   opacity: 0.8;
+}

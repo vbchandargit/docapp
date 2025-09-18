@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "name": "Doctor A",
+        "Department": "Dental Care",
+        "pic": "https://www.freeiconspng.com/uploads/doctors-transparent-icon-10.png",
+        "availability": true
+    },
+    {
+        "id": 2,
+        "name": "Doctor B",
+        "Department":"Cardiology",
+        "pic": "https://www.freeiconspng.com/uploads/doctors-transparent-icon-10.png",
+        "availability": true
+    },
+    {
+        "id": 3,
+        "name": "Doctor C",
+        "Department": "Orthopedics",
+        "pic": "https://www.freeiconspng.com/uploads/doctors-transparent-icon-10.png",
+        "availability": true
+    },
+    {
+        "id": 4,
+        "name": "Doctor D",
+        "Department": "General Care",
+        "pic": "https://www.freeiconspng.com/uploads/doctors-transparent-icon-10.png",
+        "availability": true
+    }
+]

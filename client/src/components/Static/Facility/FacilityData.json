@@ -1,0 +1,34 @@
+[
+    {
+        "title":"General Care",
+        "icon":"fa-solid fa-user-doctor"
+    },
+    {
+        "title":"Cardiology",
+        "icon":"fa-solid fa-heart-circle-check"
+    },
+    {
+        "title":"Orthopedics",
+        "icon":"fa-solid fa-bone"
+    },
+    {
+        "title":"Dental Care",
+        "icon":"fa-solid fa-tooth"
+    },
+    {
+        "title":"Pathology",
+        "icon":"fa-solid fa-bacterium"
+    },
+    {
+        "title":"Neurology",
+        "icon":"fa-solid fa-brain"
+    },
+    {
+        "title":"Ophthamology",
+        "icon":"fa-solid fa-eye"
+    },
+    {
+        "title":"24*7 Emergency Care",
+        "icon":"fa-solid fa-truck-medical"
+    }
+]

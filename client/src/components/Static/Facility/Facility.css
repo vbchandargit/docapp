@@ -1,0 +1,38 @@
+.factitle{
+    text-align: center;
+    padding-top: 40px ;
+    font-weight: bolder;
+    color: rgb(9, 174, 108);
+}
+
+.facility-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    flex-wrap: wrap;
+    background-color: azure;
+    border-radius: 3px;
+}
+
+.facility-container .card{
+    width: 400px;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 10px;
+}
+
+.facility-container i{
+    font-size: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.facility-container .card:hover{
+    cursor: pointer;
+    background-color: rgb(9, 174, 108);
+    color: white;
+}
