@@ -1,60 +1,31 @@
-import React, { useState } from 'react'
-import './Auth.css'
-import { NavLink, useNavigate } from 'react-router'
-import toast from 'react-hot-toast';
+import { useState } from "react";
+import API from "../../api/axios";
+import { useNavigate } from "react-router-dom";
 
-const Login = () => {
-    const [email,setEmail] = useState('')
-    const [password,setPassword] = useState('')
+export default function Login() {
+  const [form, setForm] = useState({ email: "", password: "" });
+  const navigate = useNavigate();
 
-    const navigate = useNavigate()
+  const handleChange = (e) => {
+    setForm({ ...form, [e.target.name]: e.target.value });
+  };
 
-    const handleSubmit = (e) => {
-        e.preventDefault()
-        try {
-            console.log('login ==>', email, password)
-            toast.success('Login success')
-            navigate('/profile')
-            setName('')
-            setEmail('')
-            setPassword('')
-            } catch (error) {
-            console.log(error)
-            toast.error(error)
-        }
-    };
-    
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    try {
+      const { data } = await API.post("/auth/login", form);
+      localStorage.setItem("user", JSON.stringify(data));
+      navigate("/");
+    } catch (error) {
+      alert(error.response.data.message || "Login failed");
+    }
+  };
+
   return (
-    <>
-      <div className="auth-container">
-        <div className='card'>
-        <h2>Login</h2>
-        <div className="form-group mb-3">
-            
-        </div>
-        <div className="form-group mb-3">
-            <input 
-                type="email"
-                placeholder='Enter your email'
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}     />
-        </div>
-        <div className="form-group mb-3">
-            <input 
-                type="password"
-                placeholder='Enter your password'
-                value={password}
-                onChange={(e) => setPassword(e.target.value)}     />
-        </div>
-        <button className='btn btn-success' disabled = {!email || !password} onClick={handleSubmit}> 
-            Login </button>
-        <p> 
-            Not an user?  <NavLink to='/register'>  Register here </NavLink>
-        </p>
-      </div>
-    </div>
-    </>
-  )
+    <form onSubmit={handleSubmit}>
+      <input name="email" placeholder="Email" onChange={handleChange} />
+      <input type="password" name="password" placeholder="Password" onChange={handleChange} />
+      <button type="submit">Login</button>
+    </form>
+  );
 }
-
-export default Login

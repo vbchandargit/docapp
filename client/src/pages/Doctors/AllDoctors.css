@@ -31,6 +31,7 @@
 
 .doc-container .card:hover{
     background-color: rgb(216,255,255);
+    transform: translateY(-5px);
 }
 
 .calender{
@@ -40,4 +41,15 @@
     margin-bottom: 20px;
     border: 1px solid teal;
     background-color: rgb(249,250,172);
+}
+
+.doc-container .row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px; 
+}
+
+.doc-container .card {
+  transition: transform 0.2s ease;
 }

@@ -1,25 +1,24 @@
 import Appointment from "../models/Appointment.js";
 
-export const bookAppointment = async (req, res) => {
-  const { doctorId, date } = req.body;
+export const createAppointment = async (req, res) => {
   try {
-    const appointment = await Appointment.create({
-      user: req.user.id,
-      doctor: doctorId,
-      date,
+    const appointment = new Appointment({
+      user: req.user._id,
+      doctor: req.body.doctor,
+      date: req.body.date,
     });
+    await appointment.save();
     res.status(201).json(appointment);
   } catch (error) {
-    res.status(500).json({ message: "Error booking appointment" });
+    res.status(500).json({ message: error.message });
   }
 };
 
-export const getMyAppointments = async (req, res) => {
+export const getUserAppointments = async (req, res) => {
   try {
-    const appointments = await Appointment.find({ user: req.user.id })
-      .populate("doctor", "name specialization");
+    const appointments = await Appointment.find({ user: req.user._id }).populate("doctor");
     res.json(appointments);
   } catch (error) {
-    res.status(500).json({ message: "Error fetching appointments" });
+    res.status(500).json({ message: error.message });
   }
 };

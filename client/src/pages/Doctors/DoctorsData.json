@@ -26,5 +26,34 @@
         "Department": "General Care",
         "pic": "https://www.freeiconspng.com/uploads/doctors-transparent-icon-10.png",
         "availability": true
+    },
+    {
+        "id": 5,
+        "name": "Doctor E",
+        "Department": "Neurology",
+        "pic": "https://www.freeiconspng.com/uploads/doctors-transparent-icon-10.png",
+        "availability": true
+    },
+    {
+        "id": 6,
+        "name": "Doctor F",
+        "Department": "24*7 Emergency Care",
+        "pic": "https://www.freeiconspng.com/uploads/doctors-transparent-icon-10.png",
+        "availability": true
+    },
+    {
+        "id": 7,
+        "name": "Doctor G",
+        "Department": "Ophthamology",
+        "pic": "https://www.freeiconspng.com/uploads/doctors-transparent-icon-10.png",
+        "availability": true
+    },
+    {
+        "id": 8,
+        "name": "Doctor H",
+        "Department": "Pathology",
+        "pic": "https://www.freeiconspng.com/uploads/doctors-transparent-icon-10.png",
+        "availability": true
     }
+
 ]
